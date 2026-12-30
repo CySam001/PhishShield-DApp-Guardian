@@ -1,0 +1,8 @@
+body { width: 280px; margin: 0; padding: 16px; font: 14px/1.5 system-ui, sans-serif; color: #1c2733; background: #fff; border-top: 6px solid #7f8c9a; }
+body[data-level="danger"] { border-color: #c0392b; }
+body[data-level="warning"] { border-color: #b9770e; }
+body[data-level="clear"] { border-color: #1e8449; }
+h1 { margin: 0 0 4px; font-size: 18px; }
+p { margin: 0 0 8px; }
+#host { font-family: ui-monospace, Consolas, monospace; font-size: 13px; color: #52606d; overflow-wrap: anywhere; }
+#advice { margin-top: 12px; font-weight: 600; color: #c0392b; }
